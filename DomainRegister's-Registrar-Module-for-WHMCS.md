@@ -8,7 +8,7 @@ For further information concerning our services, please visit [DomainRegister's 
 
 ## Version history
 
-###software version 1.01, release 20181217a
+### software version 1.01, release 20181217a
 First release, beta test
 
 ## To install:
