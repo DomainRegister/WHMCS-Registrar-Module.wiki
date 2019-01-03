@@ -1,4 +1,6 @@
 ![logo DomainRegister](https://domainregister.international/templates/dr/assets/images/dr-logo.svg)
+
+
 This Repository covers the WHMCS Registrar Module of [DomainRegister](https://domainregister.international).
 It allows for registration and management of domain names in WHMCS.
 
