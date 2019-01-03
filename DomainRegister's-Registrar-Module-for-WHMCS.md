@@ -6,10 +6,10 @@ It allows for registration and management of domain names in WHMCS.
 
 For further information concerning our services, please visit [DomainRegister's site](https://domainregister.international) and do not hesitate to [contact us](https://domainregister.international/contact.php).
 
-## History version
+## Version history
 
-software version 1.01
-software release 20181217a
+###software version 1.01, release 20181217a
+First release, beta test
 
 ## To install:
 
