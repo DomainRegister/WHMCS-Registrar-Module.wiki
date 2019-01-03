@@ -1,7 +1,14 @@
+This Repository covers the WHMCS Registrar Module of [DomainRegister](https://domainregister.international).
+It allows for registration and management of domain names in WHMCS.
+
+For further information concerning our services, please visit [DomainRegister's site](https://domainregister.international) and do not hesitate to [contact us](https://domainregister.international/contact.php).
+
+## HISTORY VERSION
+
 software version 1.01
 software release 20181217a
 
-To install:
+## To install:
 
 * Download the files.
 
